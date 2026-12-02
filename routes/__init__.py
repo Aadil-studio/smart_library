@@ -1,4 +1,6 @@
 """Shared helpers for the FastAPI layer: JSON responses, access checks, input validation."""
+from __future__ import annotations
+
 import re
 from collections.abc import Callable
 from functools import wraps
