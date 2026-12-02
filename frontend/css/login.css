@@ -1,0 +1,85 @@
+.auth .hero h1 {
+  max-width: 9.5ch;
+}
+
+.auth .hero .float > div:nth-child(1) {
+  margin-left: 62px;
+}
+
+.auth .hero .float > div:nth-child(2) {
+  margin-left: 26px;
+}
+
+@media (max-width: 860px) {
+  .auth .hero h1 {
+    font-size: 28px;
+    max-width: 8ch;
+  }
+
+  .auth .hero .float > div:nth-child(1) {
+    margin-left: 20px;
+  }
+
+  .auth .hero .float > div:nth-child(2) {
+    margin-left: 0;
+  }
+}
+
+.auth input:-webkit-autofill,
+.auth input:-webkit-autofill:hover,
+.auth input:-webkit-autofill:focus,
+.auth input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px var(--p1) inset;
+  -webkit-text-fill-color: var(--tx);
+  box-shadow: 0 0 0 1000px var(--p1) inset;
+  caret-color: var(--tx);
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.auth-password-field {
+  display: block;
+  position: relative;
+}
+
+.auth-password-field input {
+  padding-right: 42px;
+}
+
+.auth-password-toggle {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: 6px;
+  color: #94a3b8;
+  cursor: pointer;
+  display: inline-flex;
+  height: 32px;
+  justify-content: center;
+  padding: 0;
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: background-color .18s ease, color .18s ease;
+  width: 32px;
+}
+
+.auth-password-toggle:hover {
+  background: #ffffff0a;
+  color: #e2e8f0;
+}
+
+.auth-password-toggle:focus-visible {
+  outline: 2px solid var(--ac);
+  outline-offset: 2px;
+}
+
+.auth-password-toggle svg {
+  fill: none;
+  height: 18px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+  width: 18px;
+}

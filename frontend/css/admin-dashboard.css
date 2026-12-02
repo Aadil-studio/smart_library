@@ -480,6 +480,7 @@ body.admin-dashboard.role-librarian {
 .catalog-filter-toolbar .table-search { max-width: none; }
 .catalog-filter-toolbar select { background: #111a2a; border: 1px solid var(--dash-border); border-radius: 8px; color: #aab6c9; font-size: 10px; height: 35px; min-width: 0; padding: 0 24px 0 9px; width: 100%; }
 .catalog-list { display: grid; max-height: min(52vh,500px); overflow-y: auto; padding-right: 3px; }
+body.admin-dashboard.role-admin .catalog-list { scrollbar-color: #4f46e5 #111827; scrollbar-width: thin; }
 .catalog-book-row { align-items: center; border-top: 1px solid #ffffff0b; display: grid; gap: 10px; grid-template-columns: 36px minmax(0,1fr) auto; min-height: 70px; padding: 8px 0; }
 .catalog-book-cover,.catalog-book-cover .cover { height: 52px; min-height: 52px; overflow: hidden; position: relative; width: 36px; }
 .catalog-book-cover .cover { aspect-ratio: auto; background: #19253a; border: 1px solid #ffffff1a; border-radius: 4px 7px 7px 4px; box-shadow: inset 3px 0 #0003; }

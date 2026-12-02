@@ -1,21 +1,21 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1020"><title>Create account | Northstar Library</title><link rel="stylesheet" href="css/northstar.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1020"><title>Create account | Northstar Library</title><link rel="stylesheet" href="css/northstar.css"><link rel="stylesheet" href="css/login.css"></head>
 <body data-page="signup" data-base="">
 <div id="toast"></div>
 <div id="auth" class="auth">
 <section class="hero"><div class="logo">Northstar <b>Library</b></div>
-  <div><h1>Every book your campus needs, in one place.</h1><p>Search 60 titles, borrow in one tap, and keep track of due dates. Librarians and admins manage the whole shelf from the same app.</p></div>
+  <div><h1>Every book your campus needs, in one place.</h1><p>Search 30+ curated titles, borrow in one tap, and keep track of due dates. Librarians and admins manage the whole shelf from the same app.</p></div>
   <div class="shelf" id="shelf"></div><div class="float" id="float"></div></section>
 <section class="formside"><div class="card">
-<h2>Join the library</h2><p class="sub">Create your student account, then sign in to get started.</p><form id="fup">
+<h2>Join the library</h2><p class="sub">Create your student account, then sign in to get started.</p><form id="fup" autocomplete="off">
    <div class="signup-avatar-picker">
      <div class="signup-avatar-preview" id="signup-avatar-preview" aria-hidden="true">N</div>
      <div class="signup-avatar-copy"><strong>Profile photo</strong><span>Optional · JPG, PNG, or WEBP · max 2 MB</span><label class="signup-avatar-button" for="signup-avatar-input">Upload photo (optional)</label></div>
      <input id="signup-avatar-input" class="hide" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp">
    </div>
-   <label>Full name</label><input id="sn" required><div class="row2"><div><label>Student ID</label><input id="si" placeholder="STU-3001" required></div><div><label>Semester</label><select id="ss"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div></div>
-   <label>University email</label><input id="se" type="email" required><label>Department</label><select id="sd"><option>Software Engineering</option><option>Computer Science</option><option>Information Technology</option><option>Artificial Intelligence &amp; Data Science</option><option>Cybersecurity</option><option>Electronics &amp; Telecommunication</option><option>Electrical Engineering</option><option>Business Administration (BBA)</option><option>Commerce &amp; Economics</option><option>Mathematics</option><option>Physics</option><option>English Literature &amp; Linguistics</option><option>Education</option><option>Other</option></select>
-   <div class="row2"><div><label>Password</label><input id="sp" type="password" minlength="8" required></div><div><label>Confirm</label><input id="sc" type="password" required></div></div>
+   <label>Full name</label><input id="sn" autocomplete="off" required><div class="row2"><div><label>Student ID</label><input id="si" placeholder="STU-3001" autocomplete="off" required></div><div><label>Semester</label><select id="ss" autocomplete="off"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div></div>
+   <label>University email</label><input id="se" type="email" autocomplete="off" required><label>Department</label><select id="sd" autocomplete="off"><option>Software Engineering</option><option>Computer Science</option><option>Information Technology</option><option>Artificial Intelligence &amp; Data Science</option><option>Cybersecurity</option><option>Electronics &amp; Telecommunication</option><option>Electrical Engineering</option><option>Business Administration (BBA)</option><option>Commerce &amp; Economics</option><option>Mathematics</option><option>Physics</option><option>English Literature &amp; Linguistics</option><option>Education</option><option>Other</option></select>
+   <div class="row2"><div><label>Password</label><span class="auth-password-field"><input id="sp" type="password" autocomplete="new-password" minlength="8" required><button class="auth-password-toggle" type="button" data-auth-password-toggle aria-label="Toggle password visibility" aria-controls="sp" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></span></div><div><label>Confirm</label><span class="auth-password-field"><input id="sc" type="password" autocomplete="new-password" required><button class="auth-password-toggle" type="button" data-auth-password-toggle aria-label="Toggle password visibility" aria-controls="sc" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></span></div></div>
    <button class="btn" style="width:100%;margin-top:18px">Create account</button></form><p class="alt">Already registered? <a class="lnk" href="login.html">Sign in</a></p>
 </div></section></div>
-<script src="js/northstar.js"></script></body></html>
+<script src="js/northstar.js"></script><script src="js/login.js"></script></body></html>

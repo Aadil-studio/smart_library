@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1020"><title>Sign in | Northstar Library</title><link rel="stylesheet" href="css/northstar.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1020"><title>Sign in | Northstar Library</title><link rel="stylesheet" href="css/northstar.css"><link rel="stylesheet" href="css/login.css"></head>
 <body data-page="login" data-base="">
 <div id="toast"></div>
 <div id="auth" class="auth">
 <section class="hero"><div class="logo">Northstar <b>Library</b></div>
-  <div><h1>Every book your campus needs, in one place.</h1><p>Search 60 titles, borrow in one tap, and keep track of due dates. Librarians and admins manage the whole shelf from the same app.</p></div>
+  <div><h1>Every book your campus needs, in one place.</h1><p>Search 30+ curated titles, borrow in one tap, and keep track of due dates. Librarians and admins manage the whole shelf from the same app.</p></div>
   <div class="shelf" id="shelf"></div><div class="float" id="float"></div></section>
 <section class="formside"><div class="card">
 {% for category, message in flash_messages %}<p class="flash-message flash-{{ category }}">{{ message }}</p>{% endfor %}
-<h2>Welcome back</h2><p class="sub">Sign in to borrow books and track your loans.</p><form id="fin"><label>ID or email</label><input id="li" placeholder="STU-2048" autocomplete="username" required><label>Password</label><input id="lp" type="password" autocomplete="current-password" required>
+<h2>Welcome back</h2><p class="sub">Sign in to borrow books and track your loans.</p><form id="fin" autocomplete="off"><label>ID or email</label><input id="li" placeholder="STU-2048" autocomplete="off" required><label>Password</label><span class="auth-password-field"><input id="lp" type="password" autocomplete="off" required><button class="auth-password-toggle" type="button" data-auth-password-toggle aria-label="Toggle password visibility" aria-controls="lp" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></span>
    <button class="btn" style="width:100%;margin-top:18px">Sign in</button>
    <div class="demo">Use a development account:<div class="chips" style="margin-top:10px"><button type="button" class="chip" onclick="demo('2k24/swee/01', 'Student@123')">🎓 Student</button><button type="button" class="chip" onclick="demo('LIB-1001', 'Librarian@123')">📖 Librarian</button><button type="button" class="chip" onclick="demo('ADM-1001', 'Admin@123')">🛡️ Admin</button></div></div></form><p class="alt"><a class="lnk" href="forgot-password.html">Forgot password?</a> &nbsp;|&nbsp; <a class="lnk" href="signup.html">Create an account</a></p>
 </div></section></div>
-<script src="js/northstar.js"></script></body></html>
+<script src="js/northstar.js"></script><script src="js/login.js"></script></body></html>
