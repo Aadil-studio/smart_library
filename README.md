@@ -131,17 +131,6 @@ The app serves the frontend and API together over HTTPS at **https://127.0.0.1:8
 It generates a self-signed local certificate on first start; accept the browser's
 development-certificate warning. Session cookies are `Secure` by default.
 
-To run under uvicorn directly, pass the local certificate so it serves HTTPS like
-`python main.py` does:
-
-```bat
-uvicorn main:app --reload --ssl-certfile localhost-cert.pem --ssl-keyfile localhost-key.pem
-```
-
-Plain `uvicorn main:app` also starts (serving plain HTTP) and accepts logins on
-localhost. The repository ships a ready-to-use `.env`, so a fresh clone starts
-without extra configuration.
-
 ## 9. Demo Accounts
 
 `seed_demo.py` creates development-only sample accounts with well-known test credentials.
