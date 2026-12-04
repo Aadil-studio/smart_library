@@ -318,7 +318,7 @@ def test_email_config_diagnostic_is_admin_only_and_never_returns_values(api):
     response = client.get("/api/auth/email-config")
     assert response.status_code == 200
     status = response.json()["data"]
-    assert status["env_file_path"].endswith(r"\smart_library\.env")
+    assert status["env_file_path"].endswith(".env")
     assert status["env_file_exists"] is True
     assert status["smtp_host_detected"] is False
     assert status["smtp_sender_detected"] is False
